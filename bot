@@ -19,7 +19,7 @@ from datetime import timedelta
 from flask import Flask, render_template_string
 import threading
 
-TOKEN = "DEIN_BOT_TOKEN"
+TOKEN = "MTQ3NzcyMjQ4OTkzMTk2MDQ4NQ.G69ztY.JxPG7g6u4f3HDtfgAj6HLmXMQVrBIhJIkBupAU"
 
 intents = discord.Intents.all()
 bot = commands.Bot(command_prefix="!", intents=intents)
